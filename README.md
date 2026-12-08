@@ -1,4 +1,4 @@
-<h2 align="center">Hello, have a nice day! 👋</h2>
+<h2 align="center">Hope you're having a great day 👋</h2>
 
 <p align="center">
   <a href="https://velog.io/@sssooolllooo/posts">
