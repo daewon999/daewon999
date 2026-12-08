@@ -1,5 +1,13 @@
-## Hope you're having a great day 👋 [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@sssooolllooo/posts)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kdaewon999@gmail.com)
+<h2 align="center">Hello, have a nice day! 👋</h2>
+
+<p align="center">
+  <a href="https://velog.io/@sssooolllooo/posts">
+    <img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white"/>
+  </a>
+  <a href="mailto:kdaewon999@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 ## 🛠 Tech Stack
 
 ### Languages
