@@ -1,4 +1,6 @@
 ## Hope you're having a great day 👋
+[![Velog](https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@sssooolllooo/posts)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kdaewon999@gmail.com)
 ## 🛠 Tech Stack
 
 ### Languages
